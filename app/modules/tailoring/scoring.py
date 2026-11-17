@@ -8,16 +8,10 @@ import re
 import uuid
 from collections.abc import Sequence
 from dataclasses import dataclass
-from enum import StrEnum
 
 from app.modules.experience.models import Experience, ExperienceBullet
 from app.modules.skills.models import Skill
-
-
-class Importance(StrEnum):
-    MUST = "must"
-    NICE = "nice"
-
+from app.shared.enums import Importance
 
 IMPORTANCE_WEIGHT: dict[Importance, int] = {Importance.MUST: 3, Importance.NICE: 1}
 

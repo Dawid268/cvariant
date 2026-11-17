@@ -7,7 +7,6 @@ from app.modules.experience.models import Experience, ExperienceBullet
 from app.modules.skills.enums import SkillCategory
 from app.modules.skills.models import Skill
 from app.modules.tailoring.scoring import (
-    Importance,
     Requirement,
     RequirementMatch,
     TailoringOptions,
@@ -18,6 +17,7 @@ from app.modules.tailoring.scoring import (
     tailor,
     tailor_experiences,
 )
+from app.shared.enums import Importance
 
 CURRENT_YEAR = 2026
 MUST = Importance.MUST

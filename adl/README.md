@@ -13,3 +13,4 @@ likely to be questioned later. Routine changes do not need one.
 
 - [0001 – FastAPI with async SQLAlchemy and request-scoped sessions](0001-fastapi-async-sqlalchemy.md) – Accepted
 - [0002 – Unified error response format](0002-unified-error-response-format.md) – Accepted
+- [0003 – Shared domain types live in `app/shared`](0003-shared-domain-types.md) – Accepted

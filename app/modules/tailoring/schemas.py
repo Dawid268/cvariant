@@ -8,11 +8,11 @@ from app.core.schemas import CamelInputModel, CamelModel
 from app.modules.experience.schemas import BulletSkillRead
 from app.modules.skills.enums import SkillCategory
 from app.modules.tailoring.scoring import (
-    Importance,
     Requirement,
     TailoredExperience,
     TailoringResult,
 )
+from app.shared.enums import Importance
 
 RequirementName = Annotated[
     str, StringConstraints(strip_whitespace=True, min_length=1, max_length=64)
